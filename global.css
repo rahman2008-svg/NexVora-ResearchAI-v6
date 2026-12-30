@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Theme variables, so a class like bg-[--primary-bg] follows the theme without a light: override.
+  NativeWind reads a variable's dark value only from a prefers-color-scheme: dark block, so the light
+  values are the base here even though dark is the base style everywhere else in the app.
+*/
+:root {
+  --true-black: #fff;
+  --dark: #E2E7EE;
+
+  --primary-bg: #FFFFFF;
+  --secondary-bg: #D3D4D4;
+
+  --primary-text: #080914;
+  --secondary-text: #6F6F71;
+
+  --cta-blue: #782BFF;
+  --cta-blue-progress-bar: #782BFF;
+  --cta-light-blue: #782BFF;
+  --blue-200: #782BFF;
+  --blue-300: #782BFF;
+
+  --hex-gray-10: #EDF2FA;
+  --hex-gray-9: #E2E7EE;
+  --hex-gray-8: #E2E7EE;
+  --hex-gray-4: #6F6F71;
+
+  --bg-white-5: rgba(0, 0, 0, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --true-black: #000;
+    --dark: #222628;
+
+    --primary-bg: #080914;
+    --secondary-bg: #454545;
+
+    --primary-text: #fff;
+    --secondary-text: #888;
+
+    --cta-blue: #00D5FF;
+    --cta-blue-progress-bar: #00D5FF;
+    --cta-light-blue: #00D5FF;
+    --blue-200: #B2DDFF;
+    --blue-300: #00D5FF;
+
+    --hex-gray-10: #111426;
+    --hex-gray-9: #1C2038;
+    --hex-gray-8: #222628;
+    --hex-gray-4: #A5A9C5;
+
+    --bg-white-5: rgba(255, 255, 255, 0.05);
+  }
+}
